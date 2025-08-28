@@ -1,0 +1,219 @@
+/* General Styling */
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  line-height: 1.6;
+  color: #fff;
+  background: url('bk1.jpg') no-repeat center center fixed;
+  background-size: cover;
+}
+
+/* Header */
+header {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  background: rgba(0, 0, 0, 0.85);
+  color: #ffcc00;
+  padding: 15px 40px;
+  display: flex;
+  justify-content: space-between; /* Logo left, menu right */
+  align-items: center;
+  z-index: 1000;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.6);
+}
+
+header .logo h1 {
+  margin: 0;
+  font-size: 2rem;
+}
+header .logo .tagline {
+  font-size: 1rem;
+  color:white;
+  margin: 0;
+}
+
+nav ul {
+  list-style: none;
+  display: flex; /* Important for horizontal menu */
+  gap: 20px; /* Space between items */
+  margin: 0;
+  padding: 0;
+}
+
+nav ul li a {
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: bold;
+  transition: color 0.3s ease;
+}
+nav ul li a:hover {
+  color: #ffcc00;
+}
+/* Header container already uses flex */
+header {
+  flex-wrap: wrap; /* Allows nav to move down if needed */
+}
+
+/* For small screens, stack logo & nav */
+@media (max-width: 768px) {
+  nav ul {
+    flex-direction: column; /* Stack links vertically */
+    gap: 10px;
+    background: rgba(0,0,0,0.9);
+    padding: 15px;
+    display: none; /* Hidden by default */
+  }
+  
+  nav.active ul {
+    display: flex; /* Show menu when active */
+  }
+
+  .menu-toggle {
+    display: block;
+    cursor: pointer;
+    font-size: 24px;
+    color: #ffcc00;
+    margin-left: 20px;
+  }
+}
+
+/* By default, hide toggle on large screens */
+.menu-toggle {
+  display: none;
+}
+
+
+/* Hero Section */
+.hero {
+  text-align: center;
+  padding: 100px 20px;
+  position: relative;
+}
+.hero .overlay {
+  background: rgba(0, 0, 0, 0.6);
+  display: inline-block;
+  padding: 40px;
+  border-radius: 10px;
+}
+.hero h2 { font-size: 2rem; margin-bottom: 10px; }
+.hero .btn {
+  display: inline-block;
+  margin-top: 15px;
+  padding: 12px 24px;
+  background: #ffcc00;
+  color: #050505;
+  text-decoration: none;
+  font-weight: bold;
+  border-radius: 5px;
+}
+.hero .btn:hover { background: #ffaa00; }
+
+/* Sections */
+section {
+  padding: 60px 20px;
+  max-width: 1100px;
+  margin: auto;
+  background: rgba(0, 0, 0, 0.7);
+  margin-bottom: 20px;
+  border-radius: 10px;
+}
+
+h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #ffbf00;
+}
+.services .service-category {
+  margin-bottom: 30px;
+}
+.services h3 {
+  color: #ffcc00;
+}
+.services h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #ffcc00;
+}
+
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.service-category {
+  background: rgba(255, 255, 255, 0.1);
+  padding: 20px;
+  border-radius: 8px;
+  color: #ffffff;
+}
+.about-container {
+  text-align: center;
+  padding: 50px 20px;
+}
+
+.about-container p {
+  max-width: 800px;
+  margin: 10px auto;
+  font-size: 18px;
+  line-height: 1.6;
+}
+
+.about-image {
+  margin-top: 30px;
+}
+
+.about-image img {
+  max-width: 250px;
+  height: auto;
+  border-radius: 15px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+.ceo-caption {
+  margin-top: 10px;
+  font-style: italic;
+  color: #ffffff;
+  font-size: 16px;
+}
+
+
+/* Contact */
+.contact form {
+  display: grid;
+  gap: 15px;
+  max-width: 500px;
+  margin: auto;
+}
+.contact input, .contact textarea {
+  padding: 12px;
+  border: none;
+  border-radius: 5px;
+}
+.contact button {
+  padding: 12px;
+  background: #ffcc00;
+  border: none;
+  border-radius: 5px;
+  font-weight: bold;
+  cursor: pointer;
+}
+.contact button:hover { background: #ffaa00; }
+a {
+  color: #ffcc00;
+  text-decoration: none;
+}
+a:hover {
+  text-decoration: underline;
+}
+
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 15px;
+  background: rgba(0, 0, 0, 0.9);
+  font-size: 0.9rem;
+}
